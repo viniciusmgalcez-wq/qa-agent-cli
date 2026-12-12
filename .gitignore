@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+*.egg-info/
+dist/
+build/
+*.qa-tmp
+.coverage
+htmlcov/
+node_modules/
+examples/test_*.py
+examples/**/*.test.ts
+examples/**/*.spec.ts
